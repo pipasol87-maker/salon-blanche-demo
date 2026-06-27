@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salon Blanche｜表参道・完全個室のフェイシャル＆ボディサロン</title>
+<meta name="description" content="表参道の完全個室・女性専用エステサロン「Salon Blanche」。フェイシャル7メニュー、ボディ7メニュー。勧誘なし・医療提携・オーナー直接施術で、あなたの肌に静かな光を。">
+<meta property="og:title" content="Salon Blanche｜表参道のプライベートサロン">
+<meta property="og:description" content="Where silence meets your skin. 光と静けさに包まれる、表参道のプライベートサロン。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Noto+Serif+JP:wght@300;400;500;700&family=Shippori+Mincho:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+:root {
+  --bg: #faf8f5;
+  --bg-2: #f3eee6;
+  --bg-3: #ebe3d4;
+  --ink: #2a2622;
+  --ink-2: #4a4239;
+  --sub: #7a6f63;
+  --line: #e6dfd1;
+  --gold: #c9a96e;
+  --gold-dark: #a8884c;
+  --gold-light: #e0c896;
+  --rose: #d4a89a;
+  --card: #ffffff;
+  --shadow-sm: 0 4px 14px rgba(42,38,34,0.05);
+  --shadow-md: 0 14px 40px rgba(42,38,34,0.09);
+  --shadow-lg: 0 28px 70px rgba(42,38,34,0.13);
+}
+html { scroll-behavior: smooth; }
+body {
+  font-family: 'Noto Serif JP','Shippori Mincho','Yu Mincho', serif;
+  background: var(--bg); color: var(--ink); line-height: 1.9;
+  font-size: 16px; -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+.serif-en { font-family: 'Cormorant Garamond', serif; letter-spacing: 0.05em; }
+img { max-width: 100%; display: block; }
+a { color: inherit; text-decoration: none; }
+
+.reveal { opacity: 0; transform: translateY(28px); transition: opacity 1s ease, transform 1s ease; }
+.reveal.in { opacity: 1; transform: translateY(0); }
+
+/* ─── HEADER ───────────────────────────── */
+header {
+  position: fixed; top: 0; left: 0; right: 0;
+  background: rgba(250, 248, 245, 0); backdrop-filter: blur(0);
+  border-bottom: 1px solid transparent;
+  z-index: 100; padding: 22px 0;
+  transition: all .4s ease;
+}
+header.scrolled {
+  background: rgba(250, 248, 245, 0.96);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
+}
+header:not(.scrolled) .logo, header:not(.scrolled) .nav ul a { color: #fff; }
+header:not(.scrolled) .logo small { color: rgba(255,255,255,0.75); }
+header:not(.scrolled) .nav-toggle { color: #fff; }
+.nav {
+  max-width: 1200px; margin: 0 auto; padding: 0 28px;
+  display: flex; justify-content: space-between; align-items: center;
+}
+.logo {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; font-weight: 400; letter-spacing: 0.18em;
+  transition: color .4s;
+}
+.logo small {
+  display: block; font-family: 'Cormorant Garamond', serif;
+  font-size: 10px; color: var(--sub); letter-spacing: 0.35em;
+  margin-top: 2px; transition: color .4s;
+}
+.nav ul { display: flex; gap: 38px; list-style: none; align-items: center; }
+.nav ul a {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.22em;
+  color: var(--ink-2); transition: color .2s;
+  position: relative;
+}
+.nav ul a::after {
+  content: ''; position: absolute; left: 50%; bottom: -6px;
+  width: 0; height: 1px; background: var(--gold);
+  transition: width .3s ease, left .3s ease;
+}
+.nav ul a:hover::after { width: 100%; left: 0; }
+.nav ul .reserve {
+  background: var(--gold); color: #fff !important;
+  padding: 12px 26px; font-size: 12px; letter-spacing: 0.3em;
+  transition: background .25s;
+}
+.nav ul .reserve::after { display: none; }
+.nav ul .reserve:hover { background: var(--gold-dark); }
+header:not(.scrolled) .nav ul .reserve { background: var(--gold); }
+.nav-toggle { display: none; background: none; border: none; font-size: 28px; cursor: pointer; color: var(--ink); transition: color .4s; }
+
+/* ─── HERO ──────────────────────────────── */
+.hero {
+  position: relative; min-height: 100vh;
+  background:
+    linear-gradient(rgba(20, 16, 12, 0.35), rgba(20, 16, 12, 0.5)),
+    url('https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=1800&q=85') center/cover;
+  display: flex; align-items: center; justify-content: center;
+  color: #fff; text-align: center; padding: 0 24px;
+  overflow: hidden;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background: radial-gradient(circle at center, transparent 0%, rgba(0,0,0,0.35) 100%);
+  pointer-events: none;
+}
+.hero-inner { position: relative; z-index: 2; max-width: 920px; }
+.hero-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12px; letter-spacing: 0.55em; opacity: 0.9;
+  margin-bottom: 36px; color: var(--gold-light);
+}
+.hero-mark::before, .hero-mark::after {
+  content: '◆'; margin: 0 18px; opacity: 0.7; font-size: 8px;
+  vertical-align: middle;
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 7.5vw, 88px);
+  font-weight: 300; letter-spacing: 0.04em; line-height: 1.18;
+  margin-bottom: 28px;
+}
+.hero h1 em { font-style: italic; font-weight: 300; color: var(--gold-light); }
+.hero .jp {
+  font-family: 'Shippori Mincho', serif;
+  font-size: clamp(15px, 2vw, 19px); letter-spacing: 0.4em;
+  opacity: 0.95; margin-bottom: 12px; font-weight: 300;
+}
+.hero .desc {
+  font-size: 14px; opacity: 0.78; letter-spacing: 0.12em;
+  margin-bottom: 60px; font-weight: 300;
+}
+.hero-actions { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.btn {
+  display: inline-block; padding: 17px 42px;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.32em;
+  border: 1px solid currentColor;
+  transition: all .25s;
+}
+.btn.primary { background: var(--gold); color: #fff; border-color: var(--gold); }
+.btn.primary:hover { background: var(--gold-dark); border-color: var(--gold-dark); }
+.btn.ghost:hover { background: #fff; color: var(--ink); }
+.hero-badge {
+  position: absolute; bottom: 80px; right: 40px; z-index: 2;
+  background: rgba(255,255,255,0.95); color: var(--ink);
+  padding: 22px 28px; max-width: 240px; text-align: center;
+  border: 1px solid var(--gold);
+}
+.hero-badge .label {
+  font-family: 'Cormorant Garamond', serif; font-size: 11px;
+  letter-spacing: 0.35em; color: var(--gold-dark); margin-bottom: 8px;
+}
+.hero-badge .price {
+  font-family: 'Cormorant Garamond', serif; font-size: 32px;
+  font-weight: 500; color: var(--ink); line-height: 1;
+}
+.hero-badge .desc-sm {
+  font-size: 11px; color: var(--sub); margin-top: 8px; letter-spacing: 0.1em;
+}
+.scroll-cue {
+  position: absolute; bottom: 36px; left: 50%; transform: translateX(-50%);
+  color: #fff; font-family: 'Cormorant Garamond', serif;
+  font-size: 11px; letter-spacing: 0.4em; opacity: 0.8;
+  display: flex; flex-direction: column; align-items: center; gap: 14px;
+  z-index: 2;
+}
+.scroll-cue .line {
+  width: 1px; height: 50px; background: #fff;
+  animation: scrollLine 2.4s ease-in-out infinite;
+}
+@keyframes scrollLine {
+  0% { transform: scaleY(0); opacity: 0; transform-origin: top; }
+  50% { transform: scaleY(1); opacity: 1; transform-origin: top; }
+  100% { transform: scaleY(0); opacity: 0; transform-origin: bottom; }
+}
+
+/* ─── COMMON ────────────────────────────── */
+section { padding: 130px 24px; position: relative; }
+.container { max-width: 1200px; margin: 0 auto; }
+.container-narrow { max-width: 880px; margin: 0 auto; }
+.section-head { text-align: center; margin-bottom: 80px; }
+.section-head .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 14px;
+  letter-spacing: 0.5em; color: var(--gold); margin-bottom: 20px;
+  font-weight: 500;
+}
+.section-head h2 {
+  font-size: clamp(26px, 3.5vw, 38px); font-weight: 400;
+  letter-spacing: 0.15em; line-height: 1.55;
+  font-family: 'Shippori Mincho', serif;
+}
+.section-head .lead {
+  max-width: 580px; margin: 28px auto 0; font-size: 15px;
+  color: var(--sub); line-height: 2;
+}
+.gold-line {
+  width: 1px; height: 48px; background: var(--gold);
+  margin: 24px auto;
+}
+
+/* ─── CONCERN ───────────────────────────── */
+.concern {
+  background: var(--bg-2);
+  padding: 110px 24px;
+}
+.concern-list {
+  max-width: 780px; margin: 0 auto;
+  background: #fff; padding: 60px 80px;
+  border: 1px solid var(--gold);
+  position: relative;
+}
+.concern-list::before {
+  content: ''; position: absolute; top: 12px; left: 12px; right: -12px; bottom: -12px;
+  border: 1px solid var(--gold-light); z-index: -1;
+}
+.concern-head {
+  text-align: center; margin-bottom: 36px;
+  padding-bottom: 28px; border-bottom: 1px solid var(--line);
+}
+.concern-head .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.4em; color: var(--gold); margin-bottom: 10px;
+}
+.concern-head h3 {
+  font-family: 'Shippori Mincho', serif; font-size: 22px;
+  font-weight: 500; letter-spacing: 0.1em;
+}
+.concern-items { list-style: none; }
+.concern-items li {
+  padding: 16px 0 16px 44px; position: relative;
+  font-size: 16px; color: var(--ink-2);
+  letter-spacing: 0.05em; line-height: 1.7;
+  border-bottom: 1px dotted var(--line);
+}
+.concern-items li:last-child { border-bottom: none; }
+.concern-items li::before {
+  content: '✓'; position: absolute; left: 8px; top: 16px;
+  color: var(--gold); font-size: 18px; font-weight: 500;
+}
+.concern-tail {
+  text-align: center; margin-top: 36px;
+  font-family: 'Shippori Mincho', serif; font-size: 14px;
+  color: var(--gold-dark); letter-spacing: 0.25em;
+}
+
+/* ─── REASONS ───────────────────────────── */
+.reasons { background: var(--bg); }
+.reasons-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 0;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.reason-item {
+  padding: 70px 44px; text-align: center;
+  border-right: 1px solid var(--line);
+  transition: background .35s;
+}
+.reason-item:last-child { border-right: none; }
+.reason-item:hover { background: #fff; }
+.reason-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 14px; letter-spacing: 0.4em;
+  color: var(--gold); margin-bottom: 22px;
+}
+.reason-icon {
+  width: 56px; height: 56px; margin: 0 auto 28px;
+  border: 1px solid var(--gold); border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif; font-size: 22px;
+  color: var(--gold); font-style: italic;
+}
+.reason-en {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 16px; letter-spacing: 0.3em;
+  color: var(--gold-dark); margin-bottom: 10px;
+}
+.reason-jp {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 19px; letter-spacing: 0.15em;
+  margin-bottom: 28px; font-weight: 500;
+}
+.reason-line { width: 24px; height: 1px; background: var(--gold); margin: 0 auto 28px; }
+.reason-desc {
+  font-size: 14px; color: var(--sub); line-height: 2;
+  max-width: 280px; margin: 0 auto;
+}
+
+/* ─── ABOUT ─────────────────────────────── */
+.about {
+  background: var(--bg-2);
+}
+.about-grid {
+  display: grid; grid-template-columns: 5fr 6fr; gap: 80px;
+  align-items: center;
+}
+.about-img-wrap { position: relative; }
+.about-img-wrap::before {
+  content: ''; position: absolute; top: -24px; left: -24px; right: 24px; bottom: 24px;
+  border: 1px solid var(--gold); z-index: 0;
+}
+.about-img { position: relative; z-index: 1; }
+.about-img img { aspect-ratio: 4/5; object-fit: cover; }
+.about-text .en-tag {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.4em; color: var(--gold); margin-bottom: 20px;
+}
+.about-text h3 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: clamp(22px, 2.6vw, 32px); font-weight: 400;
+  margin-bottom: 36px; line-height: 1.75; letter-spacing: 0.06em;
+}
+.about-text p { color: var(--ink-2); margin-bottom: 20px; font-size: 15px; }
+.about-stats {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px;
+  margin-top: 48px; padding-top: 36px; border-top: 1px solid var(--line);
+}
+.stat-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 40px; font-weight: 400; color: var(--gold);
+  line-height: 1;
+}
+.stat-label {
+  font-size: 11px; letter-spacing: 0.25em; color: var(--sub);
+  margin-top: 10px;
+}
+
+/* ─── QUOTE ─────────────────────────────── */
+.quote-section {
+  background:
+    linear-gradient(rgba(20, 16, 12, 0.6), rgba(20, 16, 12, 0.6)),
+    url('https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=1800&q=85') center/cover fixed;
+  color: #fff; text-align: center;
+  padding: 150px 24px;
+}
+.quote-mark {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 100px; color: var(--gold-light);
+  line-height: 0.5; margin-bottom: 28px; opacity: 0.75;
+}
+.quote-text {
+  font-family: 'Shippori Mincho', serif;
+  font-size: clamp(17px, 2.1vw, 24px);
+  line-height: 2.4; letter-spacing: 0.14em;
+  max-width: 800px; margin: 0 auto;
+  font-weight: 300;
+}
+.quote-author {
+  margin-top: 44px; font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.35em; opacity: 0.9;
+}
+.quote-author span {
+  display: block; margin-top: 6px;
+  font-family: 'Shippori Mincho', serif; font-size: 12px;
+  letter-spacing: 0.18em; opacity: 0.7;
+}
+
+/* ─── MENU ──────────────────────────────── */
+.menu { background: var(--bg); }
+.menu-category { margin-bottom: 90px; }
+.menu-category:last-child { margin-bottom: 0; }
+.menu-category-head { text-align: center; margin-bottom: 56px; }
+.menu-category-head .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 32px;
+  letter-spacing: 0.3em; color: var(--gold); font-weight: 400;
+}
+.menu-category-head .jp {
+  font-size: 13px; letter-spacing: 0.4em; color: var(--sub);
+  margin-top: 10px;
+}
+.menu-category-head .line {
+  width: 30px; height: 1px; background: var(--gold); margin: 20px auto 0;
+}
+.menu-grid {
+  display: grid; grid-template-columns: repeat(2, 1fr); gap: 28px;
+}
+.menu-card {
+  background: var(--card); border: 1px solid var(--line);
+  padding: 36px; display: flex; gap: 28px; align-items: flex-start;
+  transition: transform .35s, box-shadow .35s, border-color .35s;
+}
+.menu-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+  border-color: var(--gold);
+}
+.menu-card-img {
+  width: 140px; height: 140px; flex-shrink: 0;
+  overflow: hidden;
+}
+.menu-card-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .6s;
+}
+.menu-card:hover .menu-card-img img { transform: scale(1.08); }
+.menu-card-body { flex: 1; }
+.menu-card .en-name {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.25em; color: var(--gold); margin-bottom: 6px;
+}
+.menu-card h4 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 18px; font-weight: 500; margin-bottom: 14px;
+  letter-spacing: 0.06em;
+}
+.menu-card p {
+  color: var(--sub); font-size: 13.5px; margin-bottom: 18px;
+  line-height: 1.85;
+}
+.menu-card .meta {
+  display: flex; justify-content: space-between; align-items: baseline;
+  padding-top: 14px; border-top: 1px solid var(--line);
+}
+.menu-card .meta .time {
+  font-size: 11px; letter-spacing: 0.2em; color: var(--sub);
+}
+.menu-card .meta .price {
+  font-family: 'Cormorant Garamond', serif; font-size: 20px;
+  color: var(--ink);
+}
+.menu-card .meta .price small {
+  font-size: 10px; color: var(--sub); letter-spacing: 0.15em; margin-left: 6px;
+}
+
+/* ─── TRIAL ─────────────────────────────── */
+.trial {
+  background:
+    linear-gradient(rgba(201, 169, 110, 0.92), rgba(168, 136, 76, 0.92)),
+    url('https://images.unsplash.com/photo-1487412947147-5cebf100ffc2?w=1800&q=85') center/cover;
+  color: #fff; padding: 90px 24px; text-align: center;
+}
+.trial-en {
+  font-family: 'Cormorant Garamond', serif; font-size: 14px;
+  letter-spacing: 0.5em; opacity: 0.95; margin-bottom: 18px;
+}
+.trial h3 {
+  font-family: 'Shippori Mincho', serif; font-size: clamp(22px, 3vw, 32px);
+  font-weight: 400; letter-spacing: 0.15em; margin-bottom: 24px;
+}
+.trial-price {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: clamp(40px, 6vw, 60px); font-weight: 300; line-height: 1;
+  margin-bottom: 8px; letter-spacing: 0.05em;
+}
+.trial-price small { font-size: 18px; opacity: 0.85; margin-left: 4px; }
+.trial-original {
+  font-size: 13px; letter-spacing: 0.2em; opacity: 0.85;
+  margin-bottom: 32px; text-decoration: line-through;
+}
+.trial-btn {
+  display: inline-block; background: #fff; color: var(--gold-dark);
+  padding: 18px 60px; font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.35em;
+  transition: all .25s; margin-top: 8px;
+}
+.trial-btn:hover { background: var(--ink); color: #fff; }
+.trial-note { font-size: 11px; margin-top: 18px; opacity: 0.8; letter-spacing: 0.1em; }
+
+/* ─── FLOW (Rich, photo-based) ─────────── */
+.flow { background: var(--bg-2); }
+.flow-rich {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;
+  max-width: 1200px; margin: 0 auto;
+}
+.flow-rich-item {
+  text-align: center; position: relative;
+}
+.flow-rich-img {
+  width: 100%; aspect-ratio: 3/4;
+  overflow: hidden; margin-bottom: 36px;
+  background: #fff; border: 1px solid var(--line);
+  transition: transform .35s, box-shadow .35s;
+}
+.flow-rich-item:hover .flow-rich-img {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-md);
+}
+.flow-rich-img img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .6s;
+}
+.flow-rich-item:hover .flow-rich-img img { transform: scale(1.04); }
+.flow-line {
+  position: relative; height: 28px; margin-bottom: 26px;
+}
+.flow-line::before {
+  content: ''; position: absolute; left: 0; right: 0; top: 50%;
+  height: 1px; background: var(--gold-light); transform: translateY(-50%);
+}
+.flow-rich-item:first-child .flow-line::before { left: 50%; }
+.flow-rich-item:last-child .flow-line::before { right: 50%; }
+.flow-line::after {
+  content: ''; position: absolute; left: 50%; top: 50%;
+  transform: translate(-50%, -50%);
+  width: 14px; height: 14px; border-radius: 50%;
+  background: var(--bg-2); border: 1.5px solid var(--gold);
+  transition: all .3s;
+}
+.flow-rich-item:hover .flow-line::after {
+  background: var(--gold); transform: translate(-50%, -50%) scale(1.15);
+}
+.flow-rich-num {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.35em;
+  color: var(--gold); margin-bottom: 8px;
+}
+.flow-rich-name {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 19px; letter-spacing: 0.15em; font-weight: 500;
+  margin-bottom: 16px;
+}
+.flow-rich-desc {
+  font-size: 13px; color: var(--sub); line-height: 2;
+}
+
+/* ─── STAFF ─────────────────────────────── */
+.staff { background: var(--bg); }
+.staff-lead {
+  display: grid; grid-template-columns: 300px 1fr; gap: 60px;
+  align-items: center; max-width: 960px; margin: 0 auto 90px;
+  background: #fff; padding: 56px;
+  border: 1px solid var(--line);
+  position: relative;
+}
+.staff-lead::before {
+  content: ''; position: absolute; top: 16px; left: 16px; right: -16px; bottom: -16px;
+  border: 1px solid var(--gold); z-index: -1;
+}
+.staff-lead .photo {
+  aspect-ratio: 1/1; overflow: hidden; border-radius: 50%;
+}
+.staff-lead .photo img { width: 100%; height: 100%; object-fit: cover; }
+.staff-lead .role {
+  font-family: 'Cormorant Garamond', serif; font-size: 13px;
+  letter-spacing: 0.35em; color: var(--gold); margin-bottom: 12px;
+}
+.staff-lead h3 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 28px; font-weight: 500; letter-spacing: 0.1em; margin-bottom: 6px;
+}
+.staff-lead .name-en {
+  font-family: 'Cormorant Garamond', serif; font-size: 14px;
+  letter-spacing: 0.25em; color: var(--sub); margin-bottom: 24px;
+}
+.staff-lead p { color: var(--ink-2); font-size: 14.5px; margin-bottom: 14px; }
+.staff-lead .quals {
+  margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--line);
+  font-size: 12px; color: var(--sub); letter-spacing: 0.1em;
+}
+.staff-lead .quals span { display: inline-block; margin-right: 16px; }
+.staff-lead .quals span::before { content: '◆'; color: var(--gold); margin-right: 6px; font-size: 8px; }
+
+.staff-list {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 36px;
+  max-width: 1000px; margin: 0 auto;
+}
+.staff-card { text-align: center; }
+.staff-card .photo {
+  width: 170px; height: 170px; margin: 0 auto 28px;
+  border-radius: 50%; overflow: hidden;
+  border: 1px solid var(--line);
+}
+.staff-card .photo img { width: 100%; height: 100%; object-fit: cover; }
+.staff-card .role {
+  font-family: 'Cormorant Garamond', serif; font-size: 11px;
+  letter-spacing: 0.3em; color: var(--gold); margin-bottom: 8px;
+}
+.staff-card h4 {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 18px; font-weight: 500; margin-bottom: 4px;
+}
+.staff-card .name-en {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.18em; color: var(--sub); margin-bottom: 14px;
+}
+.staff-card p { color: var(--sub); font-size: 13px; line-height: 1.9; max-width: 240px; margin: 0 auto; }
+
+/* ─── VOICE ─────────────────────────────── */
+.voice { background: var(--bg-2); }
+.voice-grid {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px;
+}
+.voice-card {
+  background: #fff; padding: 44px 38px; border: 1px solid var(--line);
+  position: relative;
+}
+.voice-card::before {
+  content: '"'; font-family: 'Cormorant Garamond', serif;
+  font-size: 80px; color: var(--gold-light);
+  position: absolute; top: 0; left: 24px; line-height: 1;
+}
+.voice-meta {
+  display: flex; align-items: center; gap: 14px;
+  margin-bottom: 24px; padding-bottom: 20px;
+  border-bottom: 1px solid var(--line);
+  position: relative; padding-top: 16px;
+}
+.voice-avatar {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--bg-2); display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif; color: var(--gold);
+  font-size: 18px; letter-spacing: 0.1em;
+  border: 1px solid var(--gold);
+}
+.voice-name {
+  font-family: 'Shippori Mincho', serif;
+  font-size: 15px; font-weight: 500;
+}
+.voice-info {
+  font-size: 12px; color: var(--sub); letter-spacing: 0.1em;
+  margin-top: 2px;
+}
+.voice-text {
+  font-size: 14px; color: var(--ink-2); line-height: 2;
+  margin-bottom: 20px;
+}
+.voice-note {
+  font-size: 10.5px; color: var(--sub); letter-spacing: 0.1em;
+  padding-top: 14px; border-top: 1px dotted var(--line);
+}
+.voice-tag {
+  display: inline-block; padding: 4px 10px;
+  background: var(--bg-2); color: var(--gold-dark);
+  font-family: 'Cormorant Garamond', serif; font-size: 10px;
+  letter-spacing: 0.2em; margin-top: 12px;
+}
+
+/* ─── GALLERY ───────────────────────────── */
+.gallery { background: var(--bg); padding-bottom: 80px; }
+.gallery-grid {
+  display: grid; grid-template-columns: repeat(6, 1fr);
+  grid-auto-rows: 160px; gap: 14px;
+  max-width: 1300px; margin: 0 auto;
+}
+.gallery-grid .g { overflow: hidden; position: relative; }
+.gallery-grid .g img {
+  width: 100%; height: 100%; object-fit: cover;
+  transition: transform .7s;
+}
+.gallery-grid .g:hover img { transform: scale(1.06); }
+.g1 { grid-column: span 2; grid-row: span 2; }
+.g2 { grid-column: span 2; grid-row: span 1; }
+.g3 { grid-column: span 2; grid-row: span 1; }
+.g4 { grid-column: span 2; grid-row: span 1; }
+.g5 { grid-column: span 2; grid-row: span 1; }
+.g6 { grid-column: span 3; grid-row: span 2; }
+.g7 { grid-column: span 3; grid-row: span 2; }
+
+/* ─── PRESS ─────────────────────────────── */
+.press {
+  background: var(--bg-2); padding: 70px 24px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+.press-head {
+  text-align: center;
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.4em; color: var(--sub); margin-bottom: 36px;
+}
+.press-logos {
+  display: flex; justify-content: center; align-items: center;
+  gap: 60px; flex-wrap: wrap;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 20px; letter-spacing: 0.15em;
+  color: var(--ink-2);
+}
+.press-logos span {
+  opacity: 0.55; transition: opacity .25s; padding: 6px 0;
+}
+.press-logos span:hover { opacity: 1; }
+.press-logos .italic { font-style: italic; }
+
+/* ─── ACCESS ────────────────────────────── */
+.access { background: var(--bg-2); }
+.access-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  align-items: stretch;
+}
+.access-info {
+  background: #fff; padding: 52px; border: 1px solid var(--line);
+}
+.access-info h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 22px; font-weight: 500; letter-spacing: 0.18em;
+  margin-bottom: 32px; padding-bottom: 20px; border-bottom: 1px solid var(--line);
+  color: var(--gold);
+}
+.access-info dl { display: grid; grid-template-columns: 110px 1fr; gap: 20px 28px; }
+.access-info dt {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12px; letter-spacing: 0.22em; color: var(--gold);
+  padding-top: 4px;
+}
+.access-info dd { font-size: 14.5px; color: var(--ink-2); line-height: 1.95; }
+.access-map {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)),
+    url('https://images.unsplash.com/photo-1480714378408-67cf0d13bc1b?w=1000&q=85');
+  background-size: cover; background-position: center;
+  min-height: 480px; display: flex; align-items: flex-end; justify-content: center;
+  padding: 30px; position: relative;
+}
+.access-pin {
+  background: #fff; padding: 18px 30px; border: 1px solid var(--gold);
+  text-align: center; box-shadow: var(--shadow-md);
+}
+.access-pin .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.3em; color: var(--gold); margin-bottom: 4px;
+}
+.access-pin .name {
+  font-family: 'Shippori Mincho', serif; font-size: 15px;
+  letter-spacing: 0.12em;
+}
+
+/* ─── FAQ ───────────────────────────────── */
+.faq { background: var(--bg); }
+.faq-list { max-width: 780px; margin: 0 auto; }
+.faq-item { border-bottom: 1px solid var(--line); }
+.faq-q {
+  width: 100%; background: none; border: none;
+  text-align: left; padding: 28px 56px 28px 8px;
+  font-family: 'Shippori Mincho', serif; font-size: 16px;
+  color: var(--ink); cursor: pointer; position: relative;
+  letter-spacing: 0.06em;
+  display: flex; align-items: center; gap: 20px;
+}
+.faq-q .q-mark {
+  font-family: 'Cormorant Garamond', serif;
+  color: var(--gold); font-size: 18px; flex-shrink: 0;
+}
+.faq-q::after {
+  content: '+'; position: absolute; right: 12px; top: 50%;
+  transform: translateY(-50%);
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 26px; color: var(--gold); font-weight: 300;
+  transition: transform .3s;
+}
+.faq-item.open .faq-q::after { content: '−'; }
+.faq-a {
+  max-height: 0; overflow: hidden;
+  transition: max-height .35s ease, padding .35s ease;
+  color: var(--sub); font-size: 14.5px; line-height: 2;
+  padding: 0 56px 0 44px;
+}
+.faq-item.open .faq-a { max-height: 240px; padding: 0 56px 28px 44px; }
+
+/* ─── CONTACT ───────────────────────────── */
+.contact { background: var(--bg-2); }
+.contact-form { max-width: 700px; margin: 0 auto; }
+.form-row { margin-bottom: 26px; }
+.form-row label {
+  display: block; font-family: 'Cormorant Garamond', serif;
+  font-size: 12px; letter-spacing: 0.28em;
+  margin-bottom: 10px; color: var(--gold);
+}
+.form-row label .req {
+  display: inline-block; margin-left: 8px; padding: 2px 8px;
+  background: var(--gold); color: #fff; font-size: 9px;
+  letter-spacing: 0.15em;
+}
+.form-row input, .form-row textarea, .form-row select {
+  width: 100%; padding: 16px 18px;
+  font-size: 15px; font-family: 'Noto Serif JP', serif;
+  border: 1px solid var(--line); background: #fff;
+  color: var(--ink); transition: border-color .2s;
+}
+.form-row input:focus, .form-row textarea:focus, .form-row select:focus {
+  outline: none; border-color: var(--gold);
+}
+.form-row textarea { resize: vertical; min-height: 160px; }
+.form-cols {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 20px;
+}
+.submit-wrap { text-align: center; margin-top: 48px; }
+.submit-btn {
+  background: var(--gold); color: #fff; border: none;
+  padding: 18px 80px; font-family: 'Cormorant Garamond', serif;
+  font-size: 13px; letter-spacing: 0.4em;
+  cursor: pointer; transition: background .25s;
+}
+.submit-btn:hover { background: var(--gold-dark); }
+.form-note {
+  text-align: center; font-size: 12px; color: var(--sub);
+  margin-top: 18px; letter-spacing: 0.1em;
+}
+.contact-extras {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px;
+  max-width: 700px; margin: 50px auto 0;
+}
+.contact-ext {
+  text-align: center; padding: 28px 18px;
+  background: #fff; border: 1px solid var(--line);
+  transition: border-color .25s;
+}
+.contact-ext:hover { border-color: var(--gold); }
+.contact-ext .en {
+  font-family: 'Cormorant Garamond', serif; font-size: 12px;
+  letter-spacing: 0.3em; color: var(--gold); margin-bottom: 8px;
+}
+.contact-ext .val {
+  font-family: 'Shippori Mincho', serif; font-size: 16px;
+  color: var(--ink); letter-spacing: 0.05em;
+}
+
+/* ─── CLOSING + FOOTER ─────────────────── */
+.closing {
+  background:
+    linear-gradient(rgba(20, 16, 12, 0.55), rgba(20, 16, 12, 0.55)),
+    url('https://images.unsplash.com/photo-1519415943484-9fa1873496d4?w=1800&q=85') center/cover;
+  color: #fff; text-align: center; padding: 110px 24px;
+}
+.closing-en {
+  font-family: 'Cormorant Garamond', serif; font-style: italic;
+  font-size: clamp(20px, 2.5vw, 28px); letter-spacing: 0.15em;
+  color: var(--gold-light); margin-bottom: 20px; font-weight: 300;
+}
+.closing-text {
+  font-family: 'Shippori Mincho', serif;
+  font-size: clamp(15px, 1.6vw, 18px); letter-spacing: 0.3em;
+  line-height: 2; max-width: 680px; margin: 0 auto;
+  font-weight: 300;
+}
+
+footer {
+  background: var(--ink); color: #c9c0b5; padding: 80px 24px 36px;
+}
+.footer-grid {
+  max-width: 1200px; margin: 0 auto;
+  display: grid; grid-template-columns: 1.5fr 1fr 1fr 1fr; gap: 48px;
+  padding-bottom: 50px; border-bottom: 1px solid #3a342e;
+}
+footer .logo { color: #fff; font-size: 28px; margin-bottom: 20px; }
+footer .logo small { color: #8a8278; }
+footer .footer-about {
+  font-size: 13px; line-height: 2; color: #aaa097; margin-top: 16px;
+}
+footer h5 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 12px; letter-spacing: 0.32em;
+  color: var(--gold-light); margin-bottom: 24px;
+}
+footer ul { list-style: none; }
+footer ul li { margin-bottom: 12px; font-size: 13px; }
+footer ul a { color: #aaa097; transition: color .2s; }
+footer ul a:hover { color: var(--gold-light); }
+.footer-sns { display: flex; gap: 14px; margin-top: 8px; }
+.footer-sns a {
+  width: 38px; height: 38px; border: 1px solid #555049;
+  border-radius: 50%; display: flex; align-items: center; justify-content: center;
+  font-family: 'Cormorant Garamond', serif; font-size: 13px;
+  letter-spacing: 0.1em; transition: all .2s;
+}
+.footer-sns a:hover { border-color: var(--gold); color: #fff; background: var(--gold-dark); }
+.footer-bottom {
+  max-width: 1200px; margin: 0 auto; padding-top: 26px;
+  display: flex; justify-content: space-between; align-items: center;
+  font-family: 'Cormorant Garamond', serif; font-size: 11px;
+  letter-spacing: 0.2em; color: #8a8278;
+}
+.footer-bottom a { color: #8a8278; margin-left: 24px; }
+.footer-bottom a:hover { color: var(--gold-light); }
+.footer-disclaimer {
+  max-width: 900px; margin: 24px auto 0; font-size: 10px;
+  color: #6b6259; line-height: 1.9; letter-spacing: 0.08em;
+  text-align: center; padding: 0 24px;
+}
+
+/* ─── RESPONSIVE ───────────────────────── */
+@media (max-width: 960px) {
+  .nav ul { display: none; position: absolute; top: 100%; left: 0; right: 0;
+    background: var(--bg); flex-direction: column; padding: 26px;
+    border-bottom: 1px solid var(--line); gap: 18px; }
+  .nav ul.open { display: flex; }
+  header:not(.scrolled) .nav ul a { color: var(--ink-2); }
+  .nav ul .reserve { width: 100%; text-align: center; }
+  .nav-toggle { display: block; }
+  section { padding: 80px 20px; }
+  .hero-badge { display: none; }
+  .concern-list { padding: 36px 28px; }
+  .concern-list::before { display: none; }
+  .reasons-grid { grid-template-columns: 1fr; }
+  .reason-item { border-right: none; border-bottom: 1px solid var(--line); padding: 50px 24px; }
+  .reason-item:last-child { border-bottom: none; }
+  .about-grid { grid-template-columns: 1fr; gap: 50px; }
+  .about-img-wrap::before { display: none; }
+  .menu-grid { grid-template-columns: 1fr; }
+  .menu-card { flex-direction: column; padding: 24px; gap: 20px; }
+  .menu-card-img { width: 100%; height: 200px; }
+  .flow-rich { grid-template-columns: repeat(2, 1fr); gap: 32px; }
+  .flow-rich-item:nth-child(2) .flow-line::before { right: 50%; }
+  .flow-rich-item:nth-child(3) .flow-line::before { left: 50%; }
+  .staff-lead { grid-template-columns: 1fr; padding: 32px; gap: 28px; text-align: center; }
+  .staff-lead::before { display: none; }
+  .staff-lead .photo { max-width: 220px; margin: 0 auto; }
+  .staff-list { grid-template-columns: 1fr; gap: 40px; }
+  .voice-grid { grid-template-columns: 1fr; }
+  .gallery-grid { grid-template-columns: repeat(4, 1fr); grid-auto-rows: 120px; }
+  .g1, .g6, .g7 { grid-column: span 2; grid-row: span 2; }
+  .g2, .g3, .g4, .g5 { grid-column: span 2; grid-row: span 1; }
+  .access-grid { grid-template-columns: 1fr; }
+  .access-info { padding: 32px; }
+  .access-info dl { grid-template-columns: 90px 1fr; gap: 14px 18px; }
+  .form-cols { grid-template-columns: 1fr; }
+  .contact-extras { grid-template-columns: 1fr; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 36px; }
+  .footer-bottom { flex-direction: column; gap: 14px; text-align: center; }
+  .footer-bottom a { margin-left: 0; margin: 0 12px; }
+  .quote-section { background-attachment: scroll; padding: 90px 24px; }
+}
+@media (max-width: 520px) {
+  .flow-rich { grid-template-columns: 1fr; gap: 40px; }
+  .flow-line::before { display: none !important; }
+  .footer-grid { grid-template-columns: 1fr; }
+  .press-logos { gap: 28px; font-size: 16px; }
+  .gallery-grid { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 140px; }
+  .g1, .g6, .g7 { grid-column: span 2; grid-row: span 2; }
+  .g2, .g3, .g4, .g5 { grid-column: span 1; grid-row: span 1; }
+  .about-stats { grid-template-columns: 1fr; gap: 16px; text-align: center; }
+}
+</style>
+</head>
+<body>
+
+<header id="header">
+  <div class="nav">
+    <div class="logo">
+      Salon Blanche
+      <small>OMOTESANDO · EST 2014</small>
+    </div>
+    <ul id="navMenu">
+      <li><a href="#concept">CONCEPT</a></li>
+      <li><a href="#menu">MENU</a></li>
+      <li><a href="#flow">FLOW</a></li>
+      <li><a href="#staff">STAFF</a></li>
+      <li><a href="#voice">VOICE</a></li>
+      <li><a href="#access">ACCESS</a></li>
+      <li><a href="#contact" class="reserve">RESERVE</a></li>
+    </ul>
+    <button class="nav-toggle" onclick="document.getElementById('navMenu').classList.toggle('open')">≡</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-inner">
+    <div class="hero-mark">SALON BLANCHE</div>
+    <h1>Where silence<br><em>meets your skin.</em></h1>
+    <p class="jp">光と静けさに包まれる、表参道のプライベートサロン。</p>
+    <p class="desc">忙しい毎日に、自分だけの余白時間を。整えるための90分を。</p>
+    <div class="hero-actions">
+      <a href="#contact" class="btn primary">RESERVE</a>
+      <a href="#menu" class="btn ghost">VIEW MENU</a>
+    </div>
+  </div>
+  <div class="hero-badge">
+    <div class="label">— FIRST VISIT —</div>
+    <div class="price">¥6,600</div>
+    <div class="desc-sm">90分・初回体験コース<br>（通常 ¥22,000）</div>
+  </div>
+  <div class="scroll-cue">
+    <span>SCROLL</span>
+    <span class="line"></span>
+  </div>
+</section>
+
+<!-- CONCERN -->
+<section class="concern">
+  <div class="concern-list reveal">
+    <div class="concern-head">
+      <div class="en">— CHECK LIST —</div>
+      <h3>こんなお悩み、ありませんか？</h3>
+    </div>
+    <ul class="concern-items">
+      <li>乾燥やくすみが気になる</li>
+      <li>朝のメイクのりが気になる</li>
+      <li>フェイスラインのゆるみが気になる</li>
+      <li>全身の巡りや冷えが気になる</li>
+      <li>自分のために使える静かな時間がないのが気になる</li>
+    </ul>
+    <div class="concern-tail">— ひとつでも当てはまる方へ、整える90分をご用意しています。</div>
+  </div>
+</section>
+
+<!-- REASONS -->
+<section id="concept" class="reasons">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">WHY CHOSEN</div>
+      <h2>Salon Blanche が選ばれる、<br>三つの理由。</h2>
+    </div>
+    <div class="reasons-grid reveal">
+      <div class="reason-item">
+        <div class="reason-num">01</div>
+        <div class="reason-icon">P</div>
+        <div class="reason-en">PRIVATE</div>
+        <div class="reason-jp">完全個室・女性専用</div>
+        <div class="reason-line"></div>
+        <p class="reason-desc">誰の視線も気にせず、ひとりの時間に深く沈む。扉の向こうは、あなただけの静寂空間です。</p>
+      </div>
+      <div class="reason-item">
+        <div class="reason-num">02</div>
+        <div class="reason-icon">N</div>
+        <div class="reason-en">NO SALES</div>
+        <div class="reason-jp">勧誘なし・明朗会計</div>
+        <div class="reason-line"></div>
+        <p class="reason-desc">追加販売や強引なご提案は一切ございません。ご予約のメニューのみで、安心してお寛ぎいただけます。</p>
+      </div>
+      <div class="reason-item">
+        <div class="reason-num">03</div>
+        <div class="reason-icon">M</div>
+        <div class="reason-en">MEDICAL</div>
+        <div class="reason-jp">オーナー施術・医療提携</div>
+        <div class="reason-line"></div>
+        <p class="reason-desc">開業以来、オーナーが一貫して担当。提携クリニック監修のもと、安心の設計でお迎えします。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-img-wrap reveal">
+        <div class="about-img">
+          <img src="images/treatment_2.jpg" alt="Salon Blanche 施術風景">
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <div class="en-tag">— ABOUT US</div>
+        <h3>表参道の静かな扉の奥に、<br>あなただけの90分を。</h3>
+        <p>Salon Blanche は2014年、表参道の路地裏に小さく開いた完全個室サロンです。ご来店からお見送りまで、他のお客さまとお会いすることはございません。</p>
+        <p>豊富な経験を持つオーナーセラピストが、お一人おひとりの肌と心に寄り添い、その日のコンディションに合わせたトリートメントをご提案いたします。</p>
+        <div class="about-stats">
+          <div>
+            <div class="stat-num">10<small style="font-size:18px;">+</small></div>
+            <div class="stat-label">YEARS</div>
+          </div>
+          <div>
+            <div class="stat-num">12,000<small style="font-size:18px;">+</small></div>
+            <div class="stat-label">SESSIONS</div>
+          </div>
+          <div>
+            <div class="stat-num">98<small style="font-size:18px;">%</small></div>
+            <div class="stat-label">RETURN RATE</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section class="quote-section">
+  <div class="container-narrow reveal">
+    <div class="quote-mark">"</div>
+    <p class="quote-text">
+      肌は、その日の心を映す鏡だと思っています。<br>
+      私がお届けしたいのは"特別な技術"ではなく、<br>
+      あなたが本来持っている美しさを、<br>
+      もう一度静かに思い出していただく時間。
+    </p>
+    <div class="quote-author">
+      MIO FUJISAWA
+      <span>オーナーセラピスト ／ AJESTHE上級認定エステティシャン</span>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu" class="menu">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">MENU & PRICE</div>
+      <h2>メニュー・料金。</h2>
+      <p class="lead">フェイシャル7メニュー、ボディ7メニューをご用意しています。<br>すべて完全個室、表示はすべて税込価格です。</p>
+    </div>
+
+    <!-- FACIAL -->
+    <div class="menu-category reveal">
+      <div class="menu-category-head">
+        <div class="en">FACIAL</div>
+        <div class="jp">フェイシャル</div>
+        <div class="line"></div>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="images/treatment_1.jpg" alt="ハイドラフェイシャル"></div>
+          <div class="menu-card-body">
+            <div class="en-name">HYDRAFACIAL</div>
+            <h4>ハイドラフェイシャル</h4>
+            <p>水流と吸引で毛穴の奥までやさしくクリアに。透明感のある印象へ導きます。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 15,400 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="images/treatment_3.jpg" alt="HIFU"></div>
+          <div class="menu-card-body">
+            <div class="en-name">HIFU LIFT</div>
+            <h4>ハイフ リフトアップ</h4>
+            <p>超音波で肌の奥にアプローチ。フェイスラインの引き締まった印象へ。</p>
+            <div class="meta"><span class="time">45 MIN</span><span class="price">¥ 22,000 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1596178065887-1198b6148b2b?w=400&q=85" alt="ハーブピーリング"></div>
+          <div class="menu-card-body">
+            <div class="en-name">HERBAL PEELING</div>
+            <h4>ハーブピーリング</h4>
+            <p>天然ハーブの力で肌のターンオーバーをサポート。なめらかな肌印象へ。</p>
+            <div class="meta"><span class="time">90 MIN</span><span class="price">¥ 19,800 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="images/treatment_2.jpg" alt="フォトフェイシャル"></div>
+          <div class="menu-card-body">
+            <div class="en-name">PHOTO FACIAL</div>
+            <h4>フォトフェイシャル</h4>
+            <p>やさしい光のケアで、明るい印象の肌へ。くすみが気になる方に。</p>
+            <div class="meta"><span class="time">45 MIN</span><span class="price">¥ 13,200 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1612799689305-2a14a7e5e0e1?w=400&q=85" alt="毛穴ディープケア"></div>
+          <div class="menu-card-body">
+            <div class="en-name">PORE DEEP CARE</div>
+            <h4>毛穴ディープケア</h4>
+            <p>クレンジング・吸引・パックの3ステップで、なめらかな肌印象へ。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 11,000 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=400&q=85" alt="RFリフト"></div>
+          <div class="menu-card-body">
+            <div class="en-name">RF LIFT</div>
+            <h4>ラジオ波リフト</h4>
+            <p>温感ケアで肌を内側からあたためて、ハリのある印象へ導きます。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 13,200 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1556228852-80b6e5eeff06?w=400&q=85" alt="炭酸パック"></div>
+          <div class="menu-card-body">
+            <div class="en-name">CARBONIC SPA</div>
+            <h4>酵素・炭酸パック</h4>
+            <p>炭酸の心地よい泡で、巡りと血色感のある印象に。短時間でしっかり整える人気メニュー。</p>
+            <div class="meta"><span class="time">45 MIN</span><span class="price">¥ 9,900 <small>税込</small></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BODY -->
+    <div class="menu-category reveal">
+      <div class="menu-category-head">
+        <div class="en">BODY</div>
+        <div class="jp">ボディ・痩身</div>
+        <div class="line"></div>
+      </div>
+      <div class="menu-grid">
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&q=85" alt="キャビテーション"></div>
+          <div class="menu-card-body">
+            <div class="en-name">CAVITATION</div>
+            <h4>キャビテーション</h4>
+            <p>超音波の心地よい振動で、すっきりとした印象へ。気になる部位を集中的に。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 14,300 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?w=400&q=85" alt="ハイパーナイフ"></div>
+          <div class="menu-card-body">
+            <div class="en-name">HYPER KNIFE</div>
+            <h4>ハイパーナイフ</h4>
+            <p>高周波の温熱トリートメントで、めぐりのある引き締まった印象へ。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 19,800 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1611073615452-29ab93c6d6fd?w=400&q=85" alt="インディバ"></div>
+          <div class="menu-card-body">
+            <div class="en-name">INDIBA</div>
+            <h4>インディバ ボディ</h4>
+            <p>深部からじんわり温めるトリートメント。冷えやめぐりが気になる方に。</p>
+            <div class="meta"><span class="time">60 MIN</span><span class="price">¥ 17,600 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=400&q=85" alt="ラジオ波ボディ"></div>
+          <div class="menu-card-body">
+            <div class="en-name">BODY RF</div>
+            <h4>ラジオ波ボディ</h4>
+            <p>気になる部位を心地よくあたためて、なめらかな肌印象とハリ感を。</p>
+            <div class="meta"><span class="time">45 MIN</span><span class="price">¥ 11,000 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1545205597-3d9d02c29597?w=400&q=85" alt="EMS"></div>
+          <div class="menu-card-body">
+            <div class="en-name">EMS TONING</div>
+            <h4>EMS ボディトーニング</h4>
+            <p>電気刺激で筋肉にアプローチ。引き締まった印象を目指す方に。</p>
+            <div class="meta"><span class="time">30 MIN</span><span class="price">¥ 8,800 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1519823551278-64ac92734fb1?w=400&q=85&sat=-30" alt="リンパドレナージュ"></div>
+          <div class="menu-card-body">
+            <div class="en-name">LYMPH DRAINAGE</div>
+            <h4>リンパドレナージュ</h4>
+            <p>セラピストの手によるハンドトリートメント。深いリラックスへと誘います。</p>
+            <div class="meta"><span class="time">90 MIN</span><span class="price">¥ 14,300 <small>税込</small></span></div>
+          </div>
+        </div>
+        <div class="menu-card">
+          <div class="menu-card-img"><img src="https://images.unsplash.com/photo-1591343395082-e120087004b4?w=400&q=85&sat=-100" alt="ボディハイフ"></div>
+          <div class="menu-card-body">
+            <div class="en-name">BODY HIFU</div>
+            <h4>ボディハイフ</h4>
+            <p>気になる部位を集中的に。引き締まったボディラインの印象を目指して。</p>
+            <div class="meta"><span class="time">45 MIN</span><span class="price">¥ 24,200 <small>税込</small></span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRIAL -->
+<section class="trial">
+  <div class="container-narrow reveal">
+    <div class="trial-en">— FIRST VISIT ONLY —</div>
+    <h3>初回限定・体験コース</h3>
+    <div class="trial-price">¥6,600<small>（税込）</small></div>
+    <div class="trial-original">通常 ¥22,000 → 70% OFF</div>
+    <a href="#contact" class="trial-btn">RESERVE NOW</a>
+    <p class="trial-note">※ お一人さま一回限り／カウンセリング込み90分／勧誘は一切ございません</p>
+  </div>
+</section>
+
+<!-- FLOW -->
+<section id="flow" class="flow">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">FLOW</div>
+      <h2>当日の流れ。</h2>
+      <p class="lead">ご来店からお見送りまで、約90分。<br>肌と心を順に解いていく、四つの時間です。</p>
+    </div>
+    <div class="flow-rich reveal">
+      <div class="flow-rich-item">
+        <div class="flow-rich-img"><img src="images/staff_owner.jpg" alt="カウンセリング" style="object-position: 35% 20%;"></div>
+        <div class="flow-line"></div>
+        <div class="flow-rich-num">STEP 01</div>
+        <div class="flow-rich-name">カウンセリング</div>
+        <div class="flow-rich-desc">その日のお肌と心に<br>そっと寄り添って、<br>整える方向を一緒に。</div>
+      </div>
+      <div class="flow-rich-item">
+        <div class="flow-rich-img"><img src="images/treatment_1.jpg" alt="クレンジング"></div>
+        <div class="flow-line"></div>
+        <div class="flow-rich-num">STEP 02</div>
+        <div class="flow-rich-name">クレンジング</div>
+        <div class="flow-rich-desc">一日の重なりを、<br>やわらかな手仕事で<br>そっと解いて。</div>
+      </div>
+      <div class="flow-rich-item">
+        <div class="flow-rich-img"><img src="images/treatment_2.jpg" alt="トリートメント"></div>
+        <div class="flow-line"></div>
+        <div class="flow-rich-num">STEP 03</div>
+        <div class="flow-rich-name">トリートメント</div>
+        <div class="flow-rich-desc">ハリ感のある印象へ。<br>透明感とうるおいを<br>重ねる90分の中心。</div>
+      </div>
+      <div class="flow-rich-item">
+        <div class="flow-rich-img"><img src="images/treatment_3.jpg" alt="アフターケア"></div>
+        <div class="flow-line"></div>
+        <div class="flow-rich-num">STEP 04</div>
+        <div class="flow-rich-name">仕上げ・アフター</div>
+        <div class="flow-rich-desc">季節のハーブティーと、<br>無理のないご提案で<br>余韻を持ち帰って。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STAFF -->
+<section id="staff" class="staff">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">THERAPIST</div>
+      <h2>セラピスト紹介。</h2>
+    </div>
+
+    <div class="staff-lead reveal">
+      <div class="photo">
+        <img src="images/staff_owner.jpg" alt="オーナーセラピスト 藤澤 澪" style="object-position: 35% 25%;">
+      </div>
+      <div>
+        <div class="role">OWNER · THERAPIST</div>
+        <h3>藤澤 澪</h3>
+        <div class="name-en">Mio Fujisawa</div>
+        <p>外資系コスメブランドの教育トレーナーを経て、2014年にSalon Blancheを開業。AJESTHE上級認定エステティシャン、CIDESCO国際認定エステティシャンの資格を保有。</p>
+        <p>「一人ひとりの肌は、その日の心と暮らしを映している」を信念に、技術と空間の両面から、お客さまの整う時間に寄り添います。</p>
+        <div class="quals">
+          <span>AJESTHE 上級認定</span>
+          <span>CIDESCO 国際認定</span>
+          <span>JEO 公認</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="staff-list reveal">
+      <div class="staff-card">
+        <div class="photo"><img src="images/staff_sakura.jpg" alt="セラピスト 佐倉 美桜" style="object-position: 70% 30%;"></div>
+        <div class="role">THERAPIST</div>
+        <h4>佐倉 美桜</h4>
+        <div class="name-en">Mio Sakura</div>
+        <p>フェイシャル担当。前職はホテルスパで7年。やさしいタッチが好評です。</p>
+      </div>
+      <div class="staff-card">
+        <div class="photo"><img src="images/staff_mirei.jpg" alt="セラピスト 林 美玲" style="object-position: 60% 25%;"></div>
+        <div class="role">THERAPIST</div>
+        <h4>林 美玲</h4>
+        <div class="name-en">Mirei Hayashi</div>
+        <p>ボディ・痩身担当。スポーツトレーナーの経験を活かした的確な施術が魅力。</p>
+      </div>
+      <div class="staff-card">
+        <div class="photo"><img src="images/staff_yui.jpg" alt="セラピスト 中島 結衣" style="object-position: 50% 25%;"></div>
+        <div class="role">RECEPTION</div>
+        <h4>中島 結衣</h4>
+        <div class="name-en">Yui Nakajima</div>
+        <p>ご予約・カウンセリング担当。お電話・LINE・Webのご相談、お気軽にどうぞ。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- VOICE -->
+<section id="voice" class="voice">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">CLIENT VOICE</div>
+      <h2>お客さまの声。</h2>
+    </div>
+    <div class="voice-grid">
+      <div class="voice-card reveal">
+        <div class="voice-meta">
+          <div class="voice-avatar">M.K</div>
+          <div>
+            <div class="voice-name">M.K. 様</div>
+            <div class="voice-info">38歳 ／ 経営者</div>
+          </div>
+        </div>
+        <p class="voice-text">打ち合わせ続きで疲れた肌が、帰り道の鏡で明るい印象に。何より勧誘がないので心から休めます。月一度の自分への約束です。</p>
+        <span class="voice-tag">FACIAL · HYDRAFACIAL</span>
+        <p class="voice-note">※ 個人の感想であり、効果には個人差があります。</p>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-meta">
+          <div class="voice-avatar">Y.S</div>
+          <div>
+            <div class="voice-name">Y.S. 様</div>
+            <div class="voice-info">42歳 ／ 医師</div>
+          </div>
+        </div>
+        <p class="voice-text">医療提携という安心感で通い始めました。完全個室で誰にも会わず、施術後はフェイスラインがすっきりとした印象に。</p>
+        <span class="voice-tag">FACIAL · HIFU</span>
+        <p class="voice-note">※ 個人の感想であり、効果には個人差があります。</p>
+      </div>
+      <div class="voice-card reveal">
+        <div class="voice-meta">
+          <div class="voice-avatar">A.T</div>
+          <div>
+            <div class="voice-name">A.T. 様</div>
+            <div class="voice-info">34歳 ／ デザイナー</div>
+          </div>
+        </div>
+        <p class="voice-text">産後はじめての自分時間がここでした。授乳中の相談にも丁寧に応えてくださり、肌も心も整った気がします。</p>
+        <span class="voice-tag">BODY · LYMPH</span>
+        <p class="voice-note">※ 個人の感想であり、効果には個人差があります。</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">SALON</div>
+      <h2>サロンの景色。</h2>
+    </div>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="g g1"><img src="images/staff_group.jpg" alt=""></div>
+    <div class="g g2"><img src="images/treatment_1.jpg" alt=""></div>
+    <div class="g g3"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?w=600&q=85" alt=""></div>
+    <div class="g g4"><img src="images/treatment_3.jpg" alt=""></div>
+    <div class="g g5"><img src="https://images.unsplash.com/photo-1556228852-80b6e5eeff06?w=600&q=85" alt=""></div>
+    <div class="g g6"><img src="images/treatment_2.jpg" alt=""></div>
+    <div class="g g7"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=900&q=85" alt=""></div>
+  </div>
+</section>
+
+<!-- PRESS -->
+<section class="press">
+  <div class="press-head">FEATURED IN</div>
+  <div class="press-logos">
+    <span class="italic">VOGUE</span>
+    <span>美的</span>
+    <span class="italic">25ans</span>
+    <span>FRaU</span>
+    <span class="italic">VERY</span>
+    <span>美ST</span>
+  </div>
+</section>
+
+<!-- ACCESS -->
+<section id="access" class="access">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">ACCESS</div>
+      <h2>店舗情報・アクセス。</h2>
+    </div>
+    <div class="access-grid">
+      <div class="access-info reveal">
+        <h3>SALON INFO</h3>
+        <dl>
+          <dt>SALON</dt><dd>Salon Blanche<br>（サロン・ブランシュ）</dd>
+          <dt>ADDRESS</dt><dd>〒107-0061<br>東京都港区北青山3-X-X<br>Blanche Bldg. 3F</dd>
+          <dt>TEL</dt><dd>03-XXXX-XXXX</dd>
+          <dt>HOURS</dt><dd>平日　 10:00 - 21:00<br>土日祝　10:00 - 19:00</dd>
+          <dt>CLOSED</dt><dd>毎週月曜日</dd>
+          <dt>ACCESS</dt><dd>東京メトロ「表参道駅」<br>A3出口より徒歩3分</dd>
+          <dt>POLICY</dt><dd>完全個室／女性専用<br>完全予約制／勧誘なし</dd>
+        </dl>
+      </div>
+      <div class="access-map reveal">
+        <div class="access-pin">
+          <div class="en">— MAP —</div>
+          <div class="name">Salon Blanche</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">FAQ</div>
+      <h2>よくあるご質問。</h2>
+    </div>
+    <div class="faq-list reveal">
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>しつこい勧誘はありませんか？</button>
+        <div class="faq-a">一切ございません。回数券や物販のご案内も、お客さまからご希望があった場合のみお伝えしております。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>予約はどのように取れますか？</button>
+        <div class="faq-a">Web予約・LINE・お電話で承ります。当日のご予約も空き状況により可能です。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>お支払い方法は？</button>
+        <div class="faq-a">現金・各種クレジットカード（VISA / Master / JCB / AMEX）・QR決済（PayPay / d払い）に対応しております。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>着替えは必要ですか？</button>
+        <div class="faq-a">専用ガウンと使い捨てショーツをご用意しております。手ぶらでお越しください。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>授乳中・妊娠中でも受けられますか？</button>
+        <div class="faq-a">メニューにより可能です。事前のカウンセリングで、その方に最適なご提案をいたします。</div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" onclick="this.parentElement.classList.toggle('open')"><span class="q-mark">Q.</span>男性の同伴は可能ですか？</button>
+        <div class="faq-a">女性専用サロンのため、店内へのご同伴はご遠慮いただいております。ご了承くださいませ。</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <div class="container">
+    <div class="section-head reveal">
+      <div class="en">RESERVATION</div>
+      <h2>ご予約・お問い合わせ。</h2>
+      <p class="lead">下記フォームより、ご希望日時とメニューをお知らせください。<br>2営業日以内にスタッフよりご連絡いたします。</p>
+    </div>
+    <form class="contact-form reveal" onsubmit="event.preventDefault(); alert('ご予約リクエストを受け付けました。ありがとうございます。'); this.reset();">
+      <div class="form-cols">
+        <div class="form-row">
+          <label>NAME<span class="req">必須</span></label>
+          <input type="text" name="name" required placeholder="山田 花子">
+        </div>
+        <div class="form-row">
+          <label>PHONE<span class="req">必須</span></label>
+          <input type="tel" name="tel" required placeholder="090-1234-5678">
+        </div>
+      </div>
+      <div class="form-row">
+        <label>EMAIL<span class="req">必須</span></label>
+        <input type="email" name="email" required placeholder="example@mail.com">
+      </div>
+      <div class="form-cols">
+        <div class="form-row">
+          <label>MENU</label>
+          <select name="menu">
+            <option>初回体験コース（¥6,600）</option>
+            <option>フェイシャルから選ぶ</option>
+            <option>ボディ・痩身から選ぶ</option>
+            <option>カウンセリングのみ</option>
+            <option>その他・相談</option>
+          </select>
+        </div>
+        <div class="form-row">
+          <label>DATE</label>
+          <input type="text" name="date" placeholder="例：7/3（土）14:00頃">
+        </div>
+      </div>
+      <div class="form-row">
+        <label>MESSAGE</label>
+        <textarea name="message" placeholder="ご相談・ご要望をお書きください（任意）"></textarea>
+      </div>
+      <div class="submit-wrap">
+        <button type="submit" class="submit-btn">SEND RESERVATION</button>
+        <p class="form-note">※ 通常2営業日以内にスタッフよりご連絡いたします</p>
+      </div>
+    </form>
+
+    <div class="contact-extras reveal">
+      <a href="tel:03-XXXX-XXXX" class="contact-ext">
+        <div class="en">TEL</div>
+        <div class="val">03-XXXX-XXXX</div>
+      </a>
+      <a href="#" class="contact-ext">
+        <div class="en">LINE</div>
+        <div class="val">@salonblanche</div>
+      </a>
+      <a href="#" class="contact-ext">
+        <div class="en">INSTAGRAM</div>
+        <div class="val">@salon_blanche</div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- CLOSING -->
+<section class="closing">
+  <div class="container-narrow reveal">
+    <p class="closing-en">A quiet light for your skin.</p>
+    <p class="closing-text">あなたの肌に、もう一度、光を。<br>― Salon Blanche, Omotesando ―</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-grid">
+    <div>
+      <div class="logo">Salon Blanche<small>OMOTESANDO · EST 2014</small></div>
+      <p class="footer-about">表参道のプライベートサロン。完全個室・女性専用・勧誘なし。<br>あなたの肌と心に寄り添う、整える90分を。</p>
+      <div class="footer-sns">
+        <a href="#" aria-label="Instagram">IG</a>
+        <a href="#" aria-label="LINE">L</a>
+        <a href="#" aria-label="X">X</a>
+        <a href="#" aria-label="Note">N</a>
+      </div>
+    </div>
+    <div>
+      <h5>MENU</h5>
+      <ul>
+        <li><a href="#concept">CONCEPT</a></li>
+        <li><a href="#menu">MENU & PRICE</a></li>
+        <li><a href="#flow">FLOW</a></li>
+        <li><a href="#staff">THERAPIST</a></li>
+        <li><a href="#voice">VOICE</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>INFORMATION</h5>
+      <ul>
+        <li><a href="#access">ACCESS</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="#contact">RESERVATION</a></li>
+        <li><a href="#">CAMPAIGN</a></li>
+        <li><a href="#">BLOG</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>OPEN HOURS</h5>
+      <ul style="color:#aaa097;">
+        <li>MON-FRI 10:00 - 21:00</li>
+        <li>SAT-SUN 10:00 - 19:00</li>
+        <li style="color:var(--gold-light);">CLOSED ON MONDAY</li>
+        <li>TEL: 03-XXXX-XXXX</li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-disclaimer">
+    ※ 当サイトに掲載されている施術の効果は個人差があり、すべての方に同様の結果を保証するものではありません。<br>表記価格はすべて税込です。掲載内容は予告なく変更となる場合がございます。
+  </div>
+  <div class="footer-bottom">
+    <div>© 2026 SALON BLANCHE. ALL RIGHTS RESERVED.</div>
+    <div>
+      <a href="#">PRIVACY POLICY</a>
+      <a href="#">TERMS</a>
+      <a href="#">SPECIFIED COMMERCIAL TRANSACTIONS</a>
+    </div>
+  </div>
+</footer>
+
+<script>
+const hdr = document.getElementById('header');
+const onScroll = () => { hdr.classList.toggle('scrolled', window.scrollY > 60); };
+window.addEventListener('scroll', onScroll); onScroll();
+
+const io = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+}, { threshold: 0.12 });
+document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+document.querySelectorAll('#navMenu a').forEach(a => a.addEventListener('click', () => {
+  document.getElementById('navMenu').classList.remove('open');
+}));
+</script>
+
+</body>
+</html>
